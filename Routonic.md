@@ -1,6 +1,6 @@
 # О сервисе
 **Routonic** это безопасный, высокоскоростной прокси-сервис, который превосходит традиционные VPN, обеспечивая неограниченный доступ даже в тех местах, где традиционные VPN не работают.<br/><br/>
-<img width="620" alt="Routonic-about" src="https://github.com/Routonic/routonic.github.io/assets/153769499/96ea23d5-7d94-4ac0-acea-45a9cb5af376"><br/>
+<img width="620" alt="Routonic-about" src="https://github.com/Routonic/VPN/assets/153769499/7aa7b8eb-ed33-426d-8482-2ed74e9ad444"><br/>_См. [Domain Fronting](https://en.wikipedia.org/wiki/Domain_fronting)_<br/>
 <br/>Подключитесь к разным регионам, чтобы защитить свое соединение,<br/>скрыть свой IP-адрес и зашифровать свой интернет-трафик¹:
 * 🌏 Азия<br/>
 * 🌎 Америка<br/>
@@ -37,38 +37,38 @@
 ## Инструкции
 ### Android / iOS / iPadOS / macOS
 ### V2Box - V2ray Client
-<img width="234" alt="V2Box 1" src="https://github.com/Routonic/routonic.github.io/assets/153769499/2816a901-218c-4a97-9f36-88678bc0ea9a"><br/>
+<img width="234" alt="V2Box 1" src="https://github.com/Routonic/VPN/assets/153769499/d393933a-97df-4d25-bbd3-b5189e717bad"><br/>
 **`Перейдите в меню "Configs";`** <br/><br/>
-<img width="234" alt="V2Box 2" src="https://github.com/Routonic/routonic.github.io/assets/153769499/1d5f2114-acaa-4ecd-b3c4-b0adc3bfc19e"><br/>
+<img width="234" alt="V2Box 2" src="https://github.com/Routonic/VPN/assets/153769499/9b57815a-b46d-45eb-8b2d-950f6b374802"><br/>
 **`Выберите "+" для добавления конфигурации, затем "Add Subscription";`** <br/><br/>
-<img width="234" alt="V2Box 3" src="https://github.com/Routonic/routonic.github.io/assets/153769499/e8c8afd3-db16-4bcd-930d-37e158f06684"><br/>
+<img width="234" alt="V2Box 3" src="https://github.com/Routonic/VPN/assets/153769499/963e9bf5-9d94-472a-9b30-dee860aac4b2"><br/>
 **`В поле URL вставьте сгенерированную ссылку в телеграм-боте и выберите "Add Subscribe";`** <br/><br/>
-<img width="234" alt="V2Box 4" src="https://github.com/Routonic/routonic.github.io/assets/153769499/77f895bd-0f41-40b8-8508-185c9bfa1aa1"><br/>
+<img width="234" alt="V2Box 4" src="https://github.com/Routonic/VPN/assets/153769499/05152d83-04b4-41aa-904a-6e77d53d7da0"><br/>
 **`Выберите регион подключения;`** <br/><br/>
-<img width="234" alt="V2Box 5" src="https://github.com/Routonic/routonic.github.io/assets/153769499/01c2871a-a9bd-4a52-8091-8bd027ac0d27"><br/>
+<img width="234" alt="V2Box 5" src="https://github.com/Routonic/VPN/assets/153769499/cacb608c-67f1-4930-bf90-fceb88a5b50b"><br/>
 **`Перейдите в меню "Home" и подключитесь с помощью слайдера "Slide to Connect".`** <br/><br/>
 
-### Windows
+### Windows / Linux
 ### Nekoray
 > **• Скачайте и распакуйте архив nekoray-windows64.zip, запустите nekoray.exe;**<br/>
 **• При первом запуске, выберите ядро Xray;**<br/>
 
-<img width="620" alt="Nekoray-add" src="https://github.com/Routonic/routonic.github.io/assets/153769499/4c90d5e2-72d3-4dd4-8abc-7a1648ad5fb3"><br/>
+<img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/e3f31013-12da-44ed-ad05-3844e7a26a93"><br/>
 **`Скопируйте сгенерированную ссылку в телеграм-боте, выберите Сервер > Добавить профиль из буфера обмена;`**<br/><br/>
 > **Nekoray поддерживает работу в двух режимах, Режим TUN и Режим системного прокси.**<br/><br/>
 **•** Режим TUN подходит для приложений, которые не поддерживают прокси.<br/>Nekoray создает виртуальное сетевое устройство для перехвата и перенаправления сетевого трафика.<br/>(см. [Заметки](https://github.com/Routonic/routonic.github.io/wiki/Routonic#%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8))<br/><br/>
 **•** Режим системного прокси подходит для приложений, совместимых с настройками системного прокси.<br/>Режим основан на встроенной поддержке прокси операционной системой.
 
 **<br/>Режим TUN**
-<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/routonic.github.io/assets/153769499/054b2ef7-a8f1-405d-93bc-5c2b7e942607"><br/>
-**`Выберите Режим TUN, затем Запустить;`**<br/><br/>
-<img width="620" alt="Nekoray-add" src="https://github.com/Routonic/routonic.github.io/assets/153769499/4cf443cd-cc22-4b94-a1aa-d86d51b46064"><br/>
+<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/1ea32c40-ee53-4032-a7eb-89b38f0ceaab"><br/>
+**`Включите Режим TUN, затем Запустить;`**<br/><br/>
+<img width="620" alt="Nekoray-stop" src="https://github.com/Routonic/VPN/assets/153769499/112ed176-d268-4c35-b23e-4510452b764c"><br/>
 **`Чтобы остановить соединение, выберите Остановить, затем отключите Режим TUN.`**<br/>
 
 **<br/>Режим системного прокси**
-<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/routonic.github.io/assets/153769499/cfa37049-0007-434f-812a-7d107bf165cb"><br/>
-**`Выберите Режим системного прокси, затем Запустить;`**<br/><br/>
-<img width="620" alt="Nekoray-add" src="https://github.com/Routonic/routonic.github.io/assets/153769499/4cf443cd-cc22-4b94-a1aa-d86d51b46064"><br/>
+<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/4ecb4ba5-dd4b-43e8-ae36-9d1ffe76ce20"><br/>
+**`Включите Режим системного прокси, затем Запустить;`**<br/><br/>
+<img width="620" alt="Nekoray-stop" src="https://github.com/Routonic/VPN/assets/153769499/112ed176-d268-4c35-b23e-4510452b764c"><br/>
 **`Чтобы остановить соединение, выберите Остановить, затем отключите Режим системного прокси.`**<br/><br/>
 
 ***
