@@ -1,6 +1,6 @@
 # О сервисе
 **Routonic** это безопасный, высокоскоростной прокси-сервис, который превосходит традиционные VPN, обеспечивая неограниченный доступ даже в тех местах, где традиционные VPN не работают.<br/><br/>
-<img width="620" alt="Routonic-about" src="https://github.com/Routonic/VPN/assets/153769499/657b6fac-bc25-4a67-935d-02e1c6704458"><br/>_См. [Domain Fronting](https://en.wikipedia.org/wiki/Domain_fronting)_<br/>
+<img width="620" alt="Routonic-about" src="https://github.com/Routonic/VPN/assets/153769499/3de87e73-a949-4fe8-955c-9dd19840d941"><br/>_См. [Domain Fronting](https://en.wikipedia.org/wiki/Domain_fronting)_<br/>
 <br/>Подключитесь к разным регионам, чтобы защитить свое соединение,<br/>скрыть свой IP-адрес и зашифровать свой интернет-трафик¹:
 * 🌏 Азия<br/>
 * 🌎 Америка<br/>
