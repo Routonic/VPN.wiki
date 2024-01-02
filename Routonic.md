@@ -9,28 +9,28 @@
 ## Начало работы
 * Отправьте сообщение [@RoutonicBot](https://t.me/RoutonicBot) в приложении Telegram;
 * После успешной оплаты, выберите "Мои настройки";
-* Добавьте сгенерированную ссылку в скачанное [клиент-приложение](https://github.com/Routonic/routonic.github.io/wiki/Routonic#%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F).
+* Добавьте сгенерированную ссылку в скачанное [клиент-приложение](https://github.com/Routonic/VPN/wiki/Routonic#%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F).
 
 ***
 
 ## Рекомендуемые клиент-приложения
 ### iOS / iPadOS / macOS
 
-* [V2Box - V2ray Client](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) <br/>[Инструкция](https://github.com/Routonic/routonic.github.io/wiki/Routonic#v2box---v2ray-client)
+* [V2Box - V2ray Client](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) <br/>[Инструкция](https://github.com/Routonic/VPN/wiki/Routonic#v2box---v2ray-client)
 
 * [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) <br/>
 
 ### Android
 
-* [V2Box - V2ray Client](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box) <br/>[Инструкция](https://github.com/Routonic/routonic.github.io/wiki/Routonic#v2box---v2ray-client)
+* [V2Box - V2ray Client](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box) <br/>[Инструкция](https://github.com/Routonic/VPN/wiki/Routonic#v2box---v2ray-client)
 
 ### Windows
 
-* [Nekoray](https://github.com/MatsuriDayo/nekoray/releases) <br/>[Инструкция](https://github.com/Routonic/routonic.github.io/wiki/Routonic#nekoray)
+* [Nekoray](https://github.com/MatsuriDayo/nekoray/releases) <br/>[Инструкция](https://github.com/Routonic/VPN/wiki/Routonic#nekoray)
 
 ### Linux
 
-* [Nekoray](https://github.com/MatsuriDayo/nekoray/releases) <br/>[Инструкция](https://github.com/Routonic/routonic.github.io/wiki/Routonic#nekoray)
+* [Nekoray](https://github.com/MatsuriDayo/nekoray/releases) <br/>[Инструкция](https://github.com/Routonic/VPN/wiki/Routonic#nekoray)
 
 ***
 
@@ -56,7 +56,7 @@
 <img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/e3f31013-12da-44ed-ad05-3844e7a26a93"><br/>
 **`Скопируйте сгенерированную ссылку в телеграм-боте, выберите Сервер > Добавить профиль из буфера обмена;`**<br/><br/>
 > **Nekoray поддерживает работу в двух режимах, Режим TUN и Режим системного прокси.**<br/><br/>
-**•** Режим TUN подходит для приложений, которые не поддерживают прокси.<br/>Nekoray создает виртуальное сетевое устройство для перехвата и перенаправления сетевого трафика.<br/>(см. [Заметки](https://github.com/Routonic/routonic.github.io/wiki/Routonic#%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8))<br/><br/>
+**•** Режим TUN подходит для приложений, которые не поддерживают прокси.<br/>Nekoray создает виртуальное сетевое устройство для перехвата и перенаправления сетевого трафика.<br/>(см. [Заметки](https://github.com/Routonic/VPN/wiki/Routonic#%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8))<br/><br/>
 **•** Режим системного прокси подходит для приложений, совместимых с настройками системного прокси.<br/>Режим основан на встроенной поддержке прокси операционной системой.
 
 **<br/>Режим TUN**
