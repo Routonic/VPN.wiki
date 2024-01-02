@@ -30,7 +30,7 @@
 
 ### Linux
 
-* [Nekoray](https://github.com/MatsuriDayo/nekoray/releases) <br/>[Инструкция](https://github.com/Routonic/VPN/wiki/Routonic#nekoray)
+* [Nekoray](https://github.com/MatsuriDayo/nekoray/releases) <br/>
 
 ***
 
@@ -48,7 +48,7 @@
 <img width="234" alt="V2Box 5" src="https://github.com/Routonic/VPN/assets/153769499/cacb608c-67f1-4930-bf90-fceb88a5b50b"><br/>
 **`Перейдите в меню "Home" и подключитесь с помощью слайдера "Slide to Connect".`** <br/><br/>
 
-### Windows / Linux
+### Windows
 ### Nekoray
 > **• Скачайте и распакуйте архив nekoray-windows64.zip, запустите nekoray.exe;**<br/>
 **• При первом запуске, выберите ядро Xray;**<br/>
