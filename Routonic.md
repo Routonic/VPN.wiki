@@ -53,22 +53,22 @@
 > **• Скачайте и распакуйте архив nekoray-windows64.zip, запустите nekoray.exe;**<br/>
 **• При первом запуске, выберите ядро Xray;**<br/>
 
-<img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/4f69d5ec-d7f6-47d1-8fe1-bf19ae8b0c98"><br/>
+<img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/4a60bb36-60a6-4d40-95bf-7c1b36311c0f"><br/>
 **`Скопируйте сгенерированную ссылку в телеграм-боте, выберите Сервер > Добавить профиль из буфера обмена;`**<br/><br/>
 > **Nekoray поддерживает работу в двух режимах, Режим TUN и Режим системного прокси.**<br/><br/>
 **•** Режим TUN подходит для приложений, которые не поддерживают прокси.<br/>Nekoray создает виртуальное сетевое устройство для перехвата и перенаправления сетевого трафика.<br/>(см. [Заметки](https://github.com/Routonic/VPN/wiki/Routonic#%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8))<br/><br/>
 **•** Режим системного прокси подходит для приложений, совместимых с настройками системного прокси.<br/>Режим основан на встроенной поддержке прокси операционной системой.
 
 **<br/>Режим TUN**
-<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/a659e1c7-ab25-4d64-8dbc-9bc3c27125e5"><br/>
+<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/fc2423ba-b4f5-48d6-8354-518fe2a8166c"><br/>
 **`Включите Режим TUN, затем Запустить;`**<br/><br/>
-<img width="620" alt="Nekoray-stop" src="https://github.com/Routonic/VPN/assets/153769499/1a224133-757b-4cf6-82c4-8cbc7b13796c"><br/>
+<img width="620" alt="Nekoray-stop" src="https://github.com/Routonic/VPN/assets/153769499/ed549c29-9934-4e2c-9e98-3257f857c52f"><br/>
 **`Чтобы остановить соединение, выберите Остановить, затем отключите Режим TUN.`**<br/>
 
 **<br/>Режим системного прокси**
-<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/3ef77752-fe86-4055-975c-21a2c3ccfe27"><br/>
+<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/ff7338b1-588f-4b14-8072-e2c13019a63a"><br/>
 **`Включите Режим системного прокси, затем Запустить;`**<br/><br/>
-<img width="620" alt="Nekoray-stop" src="https://github.com/Routonic/VPN/assets/153769499/1a224133-757b-4cf6-82c4-8cbc7b13796c"><br/>
+<img width="620" alt="Nekoray-stop" src="https://github.com/Routonic/VPN/assets/153769499/ed549c29-9934-4e2c-9e98-3257f857c52f"><br/>
 **`Чтобы остановить соединение, выберите Остановить, затем отключите Режим системного прокси.`**<br/><br/>
 
 ***
