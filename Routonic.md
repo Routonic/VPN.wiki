@@ -1,6 +1,6 @@
 # О сервисе
 **Routonic** это безопасный, высокоскоростной прокси-сервис, который превосходит традиционные VPN, обеспечивая неограниченный доступ даже в тех местах, где традиционные VPN не работают.<br/><br/>
-<img width="620" alt="Routonic-about" src="https://github.com/Routonic/VPN/assets/153769499/3de87e73-a949-4fe8-955c-9dd19840d941"><br/>_См. [Domain Fronting](https://en.wikipedia.org/wiki/Domain_fronting)_<br/>
+<img width="620" alt="Routonic-about" src="https://github.com/Routonic/VPN/assets/153769499/3de87e73-a949-4fe8-955c-9dd19840d941"><br/>_См. [Domain fronting](https://en.wikipedia.org/wiki/Domain_fronting), [Collateral freedom](https://en.wikipedia.org/wiki/Collateral_freedom)_<br/>
 <br/>Подключитесь к разным регионам, чтобы защитить свое соединение,<br/>скрыть свой IP-адрес и зашифровать свой интернет-трафик¹:
 * 🌏 Азия<br/>
 * 🌎 Америка<br/>
@@ -66,7 +66,7 @@
 **`Чтобы остановить соединение, выберите Остановить, затем отключите Режим TUN.`**<br/>
 
 **<br/>Режим системного прокси**
-<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/ff7338b1-588f-4b14-8072-e2c13019a63a"><br/>
+<br/><br/><img width="620" alt="Nekoray-add" src="https://github.com/Routonic/VPN/assets/153769499/21e7f100-5f46-4a6f-8661-8be95c6f3b4a"><br/>
 **`Включите Режим системного прокси, затем Запустить;`**<br/><br/>
 <img width="620" alt="Nekoray-stop" src="https://github.com/Routonic/VPN/assets/153769499/ed549c29-9934-4e2c-9e98-3257f857c52f"><br/>
 **`Чтобы остановить соединение, выберите Остановить, затем отключите Режим системного прокси.`**<br/><br/>
