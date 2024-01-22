@@ -1,7 +1,7 @@
 # О сервисе
 **Routonic: быстрый и надёжный VPN² | stealth прокси.**<br/><br/>
 <img width="620" alt="Routonic-about" src="https://github.com/Routonic/VPN/assets/153769499/3de87e73-a949-4fe8-955c-9dd19840d941"><br/>_См. [Domain fronting](https://en.wikipedia.org/wiki/Domain_fronting), [Collateral freedom](https://en.wikipedia.org/wiki/Collateral_freedom)_<br/>
-<br/>Подключитесь к разным регионам, чтобы защитить свое соединение,<br/>скрыть свой IP-адрес и зашифровать свой интернет-трафик¹:
+<br/>Подключитесь к разным регионам, чтобы защитить свое соединение,<br/>скрыть свой IP-адрес и зашифровать свой интернет-трафик:
 * 🌏 Азия<br/>
 * 🌎 Америка<br/>
 * 🌍 Европа<br/>
