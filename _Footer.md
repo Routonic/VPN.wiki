@@ -1,1 +1,1 @@
-Routonic | routonic@proton.me
+routonic@proton.me
