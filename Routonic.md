@@ -1,12 +1,12 @@
 # О сервисе
-**Routonic: быстрый и надёжный VPN.**<br/><br/>
+**Routonic: быстрый и надёжный VPN² | stealth прокси.**<br/><br/>
 <img width="620" alt="Routonic-about" src="https://github.com/Routonic/VPN/assets/153769499/3de87e73-a949-4fe8-955c-9dd19840d941"><br/>_См. [Domain fronting](https://en.wikipedia.org/wiki/Domain_fronting), [Collateral freedom](https://en.wikipedia.org/wiki/Collateral_freedom)_<br/>
 <br/>Подключитесь к разным регионам, чтобы защитить свое соединение,<br/>скрыть свой IP-адрес и зашифровать свой интернет-трафик¹:
 * 🌏 Азия<br/>
 * 🌎 Америка<br/>
 * 🌍 Европа<br/>
 
-## Начало работы
+## Начало работы¹
 * Отправьте сообщение [@RoutonicBot](https://t.me/RoutonicBot) в приложении Telegram;
 * После успешной оплаты, выберите "Мои настройки";
 * Добавьте сгенерированную ссылку в скачанное [клиент-приложение](https://github.com/Routonic/VPN/wiki/Routonic#%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F).
@@ -81,4 +81,5 @@
 
 ***
 
-1. Пользователю предоставляется 1,5TB трафика в месяц, по 500GB в каждом регионе.
+1. Сервис Routonic предоставляется согласно [условиям пользования](https://github.com/Routonic/VPN/wiki/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F).
+2. Основан на протоколе vless.
